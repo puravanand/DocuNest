@@ -494,7 +494,7 @@ for key, value in defaults.items():
 
 def get_llm():
     return ChatOpenAI(
-        model="mistralai/mistral-large-4-0",
+        model="qwen/qwen3.8-omni-flash:free",
         base_url="https://api.xkiro.com/v1",
     )
 
